@@ -1,3 +1,57 @@
+@media (max-width:1200px) {
+    .header_item {
+        padding-inline: 1rem;
+    }
+}
+
+@media (max-width:1024px) {
+    .games_innerGame {
+        width: 48%;
+    }
+
+    .why_card {
+        width: 48%;
+    }
+
+    .info_leftContent {
+        padding: 18px;
+    }
+
+    .info_leftContent h3 {
+        font-size: 24px;
+    }
+
+    .info_leftContent h4 {
+        font-size: 20px;
+    }
+
+    .main-heading {
+        font-size: 2.125rem;
+    }
+
+    .footer_topbar {
+        padding: 16px 60px;
+    }
+
+    .howToplay_rightContent {
+        padding: 3rem 2rem;
+    }
+
+    .mechanics_cards {
+        width: 48%;
+    }
+
+    .banner {
+        margin-bottom: 4rem;
+    }
+    .main_game {
+        margin-block: 5rem 2rem;
+    }
+    .info_sec {
+        padding-block: 120px 70px;
+    }
+}
+
 /* media query 991 */
 @media (max-width: 991px) {
 
@@ -17,6 +71,7 @@
         max-width: 350px;
         width: 100%;
         transition: 0.3s ease-in-out;
+        padding: 40px;
     }
 
     .header_list.active {
@@ -30,5 +85,211 @@
 
     .close_menu {
         display: flex;
+    }
+
+    .info_wrapper {
+        flex-direction: column;
+    }
+
+    .info_right,
+    .info_left {
+        width: 100%;
+    }
+
+    .main-heading {
+        font-size: 2rem;
+    }
+
+    .howToplay_cards {
+        flex-direction: column;
+    }
+
+    .howToplay_right {
+        width: 100%;
+    }
+
+    .howToplay_left {
+        width: 100%;
+    }
+
+    .howToplay_cards.row-reverse {
+        flex-direction: column-reverse;
+    }
+
+    .howToplay_leftImg {
+        height: 300px;
+    }
+
+    .howToplay_rightContent {
+        padding: 1.5rem 1rem;
+    }
+    .main_game {
+        margin-block: 4rem 2rem;
+    }
+    .info_sec {
+        padding-block: 100px 60px;
+    }
+}
+
+@media (max-width:767px) {
+    .games_innerGame {
+        width: 100%;
+    }
+
+    .banner_content h1 {
+        font-size: 2.5rem;
+    }
+
+    .why_card {
+        width: 100%;
+    }
+
+    .playTogether_card {
+        width: 100%;
+    }
+
+    .main-heading {
+        font-size: 1.75rem;
+    }
+
+    .footer_topbar {
+        clip-path: unset;
+        padding: 16px;
+    }
+
+    .mechanics_cards {
+        width: 100%;
+    }
+
+    .contact_inner {
+        flex-direction: column-reverse;
+    }
+
+    .contact_right {
+        width: 100%;
+    }
+
+    .contact_left {
+        width: 100%;
+    }
+
+    .contact_leftImg {
+        height: 320px;
+        margin-bottom: 1rem;
+    }
+
+    .contact_tobar {
+        text-align: center;
+        color: var(--white-color);
+        margin-bottom: 2.2rem;
+    }
+
+    .infoSec_wrapper {
+        padding: 1rem;
+    }
+
+    .infoSec_content h3 {
+        font-size: 1.5rem;
+    }
+
+    .banner {
+        margin-bottom: 3rem;
+    }
+    .main_game {
+        margin-block: 3rem 2rem;
+    }
+    .info_sec {
+        padding-block: 80px 60px;
+    }
+}
+
+@media (max-width:575px) {
+    .banner_content h1 {
+        font-size: 2rem;
+    }
+
+    .slick-arrow {
+        display: none !important;
+    }
+
+    .footer_btmWrapp {
+        flex-direction: column;
+        gap: 1rem 0;
+    }
+
+    .Social h4 {
+        margin-bottom: 1rem;
+        font-size: 18px;
+        font-weight: 400;
+        text-align: center;
+    }
+
+    .banner {
+        height: 400px;
+    }
+
+    .banner_content h4 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+
+    }
+
+    .banner {
+        margin-bottom: 2rem;
+    }
+
+    .ptb {
+        padding-block: 3rem;
+    }
+
+    .SpinWin {
+        height: 400px;
+    }
+
+    .featured {
+        padding-block: 2rem 3rem;
+    }
+
+    .featured_btn {
+        margin-top: 6rem;
+    }
+
+    .info_rightImg {
+        height: 330px;
+    }
+
+    .why_iconwrap {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 0.8rem;
+    }
+    .why_contnet h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .why_icon {
+        width: 2.2rem;
+        height: 2.2rem;
+    }
+    .playTogether_icon {
+        width: 2rem;
+        height: 2rem;
+    }
+    .playTogether_iconWrapp {
+        width: 3.2rem;
+        height: 3.2rem;
+    }
+    .main_game {
+        margin-block:2rem;
+    }
+    .info_sec {
+        padding-block:60px;
+    }
+}
+
+@media (max-width:480px) {
+    .banner_content h1 {
+        font-size: 1.8rem;
     }
 }

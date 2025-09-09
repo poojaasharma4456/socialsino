@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.png">
     <title>Home</title>
     <!-- bootstrap link -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -19,7 +21,128 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <!-- responsive link -->
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        /* ***********************************TP media query start***************************************************  */
+        /* media query 575 */
 
+        @media(max-width:575px) {
+
+            .desktop-version {
+                display: block;
+            }
+
+            .mobile-view {
+                display: none;
+            }
+
+            .tp-logo {
+                max-width: 250px;
+            }
+
+            .top-list-wrap {
+                padding: 20px 40px;
+            }
+
+            .Stars {
+                margin-left: 16px;
+            }
+
+            .top-list-wrap {
+                padding: 20px;
+            }
+
+        }
+
+        /* media query 525 */
+        @media(max-width:525px) {
+            .toplist-heading h4 {
+                font-size: 21px;
+            }
+
+            .rating-txt p span,
+            .votes-txt p span {
+                font-size: 14px;
+            }
+
+            .top-list-btn {
+                margin-top: 24px;
+            }
+
+            .gamb-logos ul li .btn-logos {
+                width: 8.375rem;
+            }
+
+        }
+
+        /* media query 480 */
+
+        @media(max-width:480px) {
+
+            .rating-txt p span,
+            .votes-txt p span {
+                font-size: 12px;
+            }
+
+            .top-list-btn .shopbtn {
+                line-height: normal;
+                padding: 8px 24px;
+            }
+
+            .visit-btn {
+                padding: 12px 20px;
+            }
+
+            .Stars {
+                font-size: 18px;
+            }
+
+            .gamb-logos ul li .btn-logos {
+                width: 6.375rem;
+            }
+        }
+
+        /* media query 400 */
+        @media(max-width:400px) {
+            .tp-banner-text-group h2 {
+                font-size: 26px;
+            }
+
+            .casino-section h2 {
+                font-size: 25px;
+            }
+
+            .toplist-heading p {
+                font-size: 1.3rem;
+            }
+
+            .toplist-heading h4 {
+                font-size: 17px;
+            }
+        }
+
+        /* media query 350 */
+        @media(max-width:350px) {
+            .top-list-wrap {
+                padding: 15px;
+            }
+
+            .tp-logo {
+                height: 70px;
+            }
+
+            .toplist-heading h4 {
+                font-size: 16px;
+                font-weight: 700;
+            }
+
+            .top-list-btn .shopbtn {
+                padding: 6px 18px;
+            }
+
+        }
+
+        /* ***********************************Tp media query end***************************************************  */
+    </style>
 </head>
 
 
@@ -36,26 +159,26 @@
                 <div class="header_navbar">
                     <ul class="header_list">
                         <li class="header_item">
-                            <a href="/" class="header_link active">Homepage</a>
+                            <a href="/" class="header_link active">Home</a>
                         </li>
                         <li class="header_item">
-                            <a href="classic-games.html" class="header_link">Classic Games
+                            <a href="classic-games" class="header_link">Classic Games
                             </a>
                         </li>
                         <li class="header_item">
-                            <a href="new-games.html" class="header_link">New Games
+                            <a href="new-games" class="header_link">New Games
                             </a>
                         </li>
                         <li class="header_item">
-                            <a href="How-to-play.html" class="header_link">How To Play
+                            <a href="how-to-play" class="header_link">How To Play
                             </a>
                         </li>
                         <li class="header_item">
-                            <a href="about-us.html" class="header_link">About Us
+                            <a href="about-us" class="header_link">About Us
                             </a>
                         </li>
                         <li class="header_item">
-                            <a href="contact-us.html" class="header_link">Contact Us
+                            <a href="contact-us" class="header_link">Contact Us
                             </a>
                         </li>
                         <li class="close_menu">
@@ -70,356 +193,424 @@
         </div>
     </header>
     <!-- header section end -->
+    <!-- ================== Desktop start ================== -->
+    <div class="desktop-version">
 
-    <!-- banner section  start -->
-    <div class="banner">
-        <div class="container">
-            <div class="banner_content">
-                <h4> Socialsino - The Ultimate Social Casino </h4>
-                <h1>Play, Compete, and Win Virtual Rewards!</h1>
-                <p>
-                    Enjoy free-to-play casino games with friends, climb the leaderboards, and earn daily rewards. No
-                    real money gambling – just pure fun!
-
-                </p>
-                <div class="banner_btns">
-                    <a href="#" class="btn btn_playNow">Play Now</a>
-                    <a href="#" class="btn btn_SignUp">Sign Up</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- banner section  end -->
-    <!-- features section  start-->
-    <div class="featured">
-        <div class="container">
-            <div class="featured_wrapper">
-                <h2 class="main-heading">Top Social Casino Games</h2>
-                <div class="perfectSlider">
-                    <!-- sec1 -->
-                    <div>
-                        <a href="#" class="featured_card">
-                            <div class="featured_cardContent">
-                                <h4>Golden Spins Slots</h4>
-                                <p>Spin to win big jackpots!</p>
-                            </div>
-                        </a>
-                    </div>
-                    <!-- sec2 -->
-                    <div>
-                        <a href="#" class="featured_card"
-                            style="background-image: url(assets/images/featured-img2.png);">
-                            <div class="featured_cardContent">
-                                <h4>Royal Flush Poker</h4>
-                                <p>Test your skills in multiplayer poker.
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-                    <!-- sec3 -->
-                    <div>
-                        <a href="#" class="featured_card"
-                            style="background-image: url(assets/images/featured-img3.png);">
-                            <div class="featured_cardContent">
-                                <h4>21 Blitz Blackjack</h4>
-                                <p>Fast-paced, high-stakes action.
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- sec4 -->
-                    <div>
-                        <a href="#" class="featured_card"
-                            style="background-image: url(assets/images/featured-img4.png);">
-                            <div class="featured_cardContent">
-                                <h4>Roulette Royale</h4>
-                                <p>Classic casino fun with a social twist.
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-                    <!-- sec5 -->
-                    <div>
-                        <a href="#" class="featured_card"
-                            style="background-image: url(assets/images/featured-img5.png);">
-                            <div class="featured_cardContent">
-                                <h4>Bingo Bonanza</h4>
-                                <p>Exciting rounds with friends.
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-                    <!-- sec6 -->
-                    <div>
-                        <a href="#" class="featured_card"
-                            style="background-image: url(assets/images/featured-img6.png);">
-                            <div class="featured_cardContent">
-                                <h4>Lucky Keno </h4>
-                                <p>Try your luck with big multipliers.
-
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <a href="#" class="btn featured_btn">See All Games</a>
-            </div>
-        </div>
-    </div>
-    <!-- features section  end-->
-
-    <!-- why section start -->
-    <div class="why ptb">
-        <div class="container">
-            <div class="why_wrapper">
-                <!-- sec1 -->
-                <div class="why_card">
-                    <div class="why_iconwrap">
-                        <div class="why_icon"></div>
-                    </div>
-                    <div class="why_contnet">
-                        <h4>Fun & Free</h4>
-                        <p>Enjoy unlimited social casino games at no cost!
-                        </p>
-                    </div>
-                </div>
-
-                <!-- sec2 -->
-                <div class="why_card">
-                    <div class="why_iconwrap">
-                        <div class="why_icon" style="background-image: url(assets/images/why-icon2.png);"></div>
-                    </div>
-                    <div class="why_contnet">
-                        <h4>Compete with Friends</h4>
-                        <p> Challenge players worldwide in leaderboards & tournaments.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- sec3 -->
-                <div class="why_card">
-                    <div class="why_iconwrap">
-                        <div class="why_icon" style="background-image: url(assets/images/why-icon3.png);"></div>
-                    </div>
-                    <div class="why_contnet">
-                        <h4>Daily Rewards</h4>
-                        <p> Log in every day for free spins, bonuses, and prizes.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- why section end -->
-
-    <!-- Join Exciting start -->
-    <div class="info ptb">
-        <div class="container">
-            <div class="info_wrapper">
-                <div class="info_right">
-                    <div class="info_rightImg"></div>
-                </div>
-                <div class="info_left">
-                    <div class="info_leftContent">
-                        <h3>Join Exciting Casino Tournaments!
-                        </h3>
-                        <h4>Ongoing Tournament: Slot Royale Challenge – Win Big on the Leaderboard!</h4>
-                        <h5>Leaderboard Preview:
-                        </h5>
-                        <ul>
-                            <li>
-                                1. BlazingBryce - 125,000 points
-                            </li>
-                            <li>
-                                2. NeonNina - 112,500 points
-                            </li>
-                            <li>
-                                3. PhantomPhil - 105,000 points
-                            </li>
-                            <li>
-                                4. WildWes - 97,000 points
-                            </li>
-                            <li>
-                                5. StormySage - 89,500 points
-
-                            </li>
-                        </ul>
-                        <button class="btn join_btn">Join Now</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Join Exciting end -->
-
-    <!-- Play Together section start -->
-    <div class="playTogether ptb">
-        <div class="container">
-            <div class="playTogether_wrapper">
-                <h2 class="main-heading">Play Together, Win Together!
-                </h2>
-                <div class="playTogether_inner">
-                    <div class="playTogether_card">
-                        <div class="playTogether_iconWrapp">
-                            <div class="playTogether_icon">
-
-                            </div>
-                        </div>
-                        <div class="playTogether_content">
-                            <h4>Friend System</h4>
-                            <p> Add friends, send gifts, and challenge each other.</p>
-                        </div>
-                    </div>
-                    <div class="playTogether_card">
-                        <div class="playTogether_iconWrapp">
-                            <div class="playTogether_icon"
-                                style="background-image: url(assets/images/play-together2.png);">
-
-                            </div>
-                        </div>
-                        <div class="playTogether_content">
-                            <h4>Live Chat & Clubs</h4>
-                            <p> Engage with the community, create or join casino clubs.</p>
-                        </div>
-                    </div>
-                </div>
-                <p class="playTogether_desc">
-                    <a href="#"> Join the Socialsino Community</a>
-                </p>
-            </div>
-        </div>
-    </div>
-    <!-- Play Together section end -->
-
-    <!-- Spin & Win section start -->
-    <div class="SpinWin">
-        <div class="container">
-            <div class="SpinWin_wrapper">
-                <div class="SpinWin_content">
-                    <h3 class="main-heading">Spin & Win Every Day!
-                    </h3>
-                    <p>Log in to claim your <strong>Daily Bonus Spin</strong> for extra rewards!
-                    </p>
+        <!-- banner section  start -->
+        <div class="banner">
+            <div class="container">
+                <div class="banner_content over-flow-h" data-aos="fade-right" data-aos-duration="1500">
+                    <h4> Socialsino - The Ultimate Social Casino </h4>
+                    <h1>Play, Compete, and Win Virtual Rewards!</h1>
                     <p>
-                        <a href="#">Claim Your Daily Bonus</a>
+                        Enjoy free-to-play casino games with friends, climb the leaderboards, and earn daily rewards. No
+                        real money gambling – just pure fun!
+
+                    </p>
+                    <div class="banner_btns">
+                        <a href="classic-games" class="btn btn_playNow">Play Now</a>
+                        <a href="signup" class="btn btn_SignUp">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- banner section  end -->
+        <!-- features section  start-->
+        <div class="featured over-flow-h">
+            <div class="container">
+                <div class="featured_wrapper">
+                    <h2 class="main-heading" data-aos="fade-right" data-aos-duration="1500">Top Social Casino Games</h2>
+                    <div class="perfectSlider" data-aos="fade-down" data-aos-duration="1500">
+                        <!-- sec1 -->
+                        <div>
+                            <a href="classic-games" class="featured_card" data-aos="fade-right"
+                                data-aos-duration="1500">
+                                <div class="featured_cardContent">
+                                    <h4>Golden Spins Slots</h4>
+                                    <p>Spin to win big jackpots!</p>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- sec2 -->
+                        <div>
+                            <a href="classic-games" class="featured_card" data-aos="fade-down" data-aos-duration="1500"
+                                style="background-image: url(assets/images/featured-img2.png);">
+                                <div class="featured_cardContent">
+                                    <h4>Royal Flush Poker</h4>
+                                    <p>Test your skills in multiplayer poker.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- sec3 -->
+                        <div>
+                            <a href="classic-games" class="featured_card" data-aos="fade-left" data-aos-duration="1500"
+                                style="background-image: url(assets/images/featured-img3.png);">
+                                <div class="featured_cardContent">
+                                    <h4>21 Blitz Blackjack</h4>
+                                    <p>Fast-paced, high-stakes action.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- sec4 -->
+                        <div>
+                            <a href="classic-games" class="featured_card"
+                                style="background-image: url(assets/images/featured-img4.png);">
+                                <div class="featured_cardContent">
+                                    <h4>Roulette Royale</h4>
+                                    <p>Classic casino fun with a social twist.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- sec5 -->
+                        <div>
+                            <a href="classic-games" class="featured_card"
+                                style="background-image: url(assets/images/featured-img5.png);">
+                                <div class="featured_cardContent">
+                                    <h4>Bingo Bonanza</h4>
+                                    <p>Exciting rounds with friends.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- sec6 -->
+                        <div>
+                            <a href="classic-games" class="featured_card"
+                                style="background-image: url(assets/images/featured-img6.png);">
+                                <div class="featured_cardContent">
+                                    <h4>Lucky Keno </h4>
+                                    <p>Try your luck with big multipliers.
+
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <a href="classic-games" class="btn featured_btn">See All Games</a>
+                </div>
+            </div>
+        </div>
+        <!-- features section  end-->
+
+        <!-- why section start -->
+        <div class="why ptb over-flow-h">
+            <div class="container">
+                <div class="why_topbar">
+                    <h2 class="main-heading">Why Play on Socialsino?
+                    </h2>
+                </div>
+                <div class="why_wrapper">
+                    <!-- sec1 -->
+                    <div class="why_card" data-aos="fade-down-right" data-aos-duration="1500">
+                        <div class="why_iconwrap">
+                            <div class="why_icon"></div>
+                        </div>
+                        <div class="why_contnet">
+                            <h4>Fun & Free</h4>
+                            <p>Enjoy unlimited social casino games at no cost!
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- sec2 -->
+                    <div class="why_card" data-aos="fade-down" data-aos-duration="1500">
+                        <div class="why_iconwrap">
+                            <div class="why_icon" style="background-image: url(assets/images/why-icon2.png);"></div>
+                        </div>
+                        <div class="why_contnet">
+                            <h4>Compete with Friends</h4>
+                            <p> Challenge players worldwide in leaderboards & tournaments.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- sec3 -->
+                    <div class="why_card" data-aos="fade-up-left" data-aos-duration="1500">
+                        <div class="why_iconwrap">
+                            <div class="why_icon" style="background-image: url(assets/images/why-icon3.png);"></div>
+                        </div>
+                        <div class="why_contnet">
+                            <h4>Daily Rewards</h4>
+                            <p> Log in every day for free spins, bonuses, and prizes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- why section end -->
+
+        <!-- Join Exciting start -->
+        <div class="info ptb over-flow-h">
+            <div class="container">
+                <div class="info_wrapper" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="info_right">
+                        <div class="info_rightImg"></div>
+                    </div>
+                    <div class="info_left">
+                        <div class="info_leftContent">
+                            <h3>Join Exciting Casino Tournaments!
+                            </h3>
+                            <h4>Ongoing Tournament: Slot Royale Challenge – Win Big on the Leaderboard!</h4>
+                            <h5>Leaderboard Preview:
+                            </h5>
+                            <ul>
+                                <li>
+                                    1. BlazingBryce - 125,000 points
+                                </li>
+                                <li>
+                                    2. NeonNina - 112,500 points
+                                </li>
+                                <li>
+                                    3. PhantomPhil - 105,000 points
+                                </li>
+                                <li>
+                                    4. WildWes - 97,000 points
+                                </li>
+                                <li>
+                                    5. StormySage - 89,500 points
+
+                                </li>
+                            </ul>
+                            <a href="classic-games" class="btn join_btn">Join Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Join Exciting end -->
+
+        <!-- Play Together section start -->
+        <div class="playTogether ptb over-flow-h">
+            <div class="container">
+                <div class="playTogether_wrapper" data-aos="fade-up" data-aos-duration="1500">
+                    <h2 class="main-heading">Play Together, Win Together!
+                    </h2>
+                    <div class="playTogether_inner">
+                        <div class="playTogether_card" data-aos="fade-right" data-aos-duration="1500">
+                            <div class="playTogether_iconWrapp">
+                                <div class="playTogether_icon">
+
+                                </div>
+                            </div>
+                            <div class="playTogether_content">
+                                <h4>Friend System</h4>
+                                <p> Add friends, send gifts, and challenge each other.</p>
+                            </div>
+                        </div>
+                        <div class="playTogether_card" data-aos="fade-left" data-aos-duration="1500">
+                            <div class="playTogether_iconWrapp">
+                                <div class="playTogether_icon"
+                                    style="background-image: url(assets/images/play-together2.png);">
+
+                                </div>
+                            </div>
+                            <div class="playTogether_content">
+                                <h4>Live Chat & Clubs</h4>
+                                <p> Engage with the community, create or join casino clubs.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="playTogether_desc">
+                        <a href="signup" class="btn"> Join the Socialsino Community</a>
                     </p>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Spin & Win section end -->
+        <!-- Play Together section end -->
 
-
-    <!-- testimonali section  -->
-    <div class="testimonial ptb">
-        <div class="container">
-            <div class="testimonial_wrapper">
-                <h2 class="main-heading">What Players Love About Socialsino
-                </h2>
-                <div class="testimonial_inner">
-
-                    <div class="testimonialSec">
-                        <!-- sec1 -->
-                        <div>
-                            <div class="testimonial_card">
-                                <div class="testimonial_cardProfilSec">
-                                    <div class="testimonial_cardProfil">
-                                    </div>
-                                </div>
-                                <div class="testimonial_content">
-                                    <p>Socialsino makes playing casino games so much more fun with friends!</p>
-                                    <h6>PixelPenny</h6>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- sec2 -->
-                        <div>
-                            <div class="testimonial_card">
-                                <div class="testimonial_cardProfilSec">
-                                    <div class="testimonial_cardProfil">
-                                    </div>
-                                </div>
-                                <div class="testimonial_content">
-                                    <p>The leaderboards and tournaments keep me coming back every day!</p>
-                                    <h6>ThunderTheo
-                                    </h6>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- sec3 -->
-                        <div>
-                            <div class="testimonial_card">
-                                <div class="testimonial_cardProfilSec">
-                                    <div class="testimonial_cardProfil">
-                                    </div>
-                                </div>
-                                <div class="testimonial_content">
-                                    <p>I love collecting rewards and climbing the ranks!</p>
-                                    <h6>BlazeBrandon
-                                    </h6>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- sec1 -->
-                        <div>
-                            <div class="testimonial_card">
-                                <div class="testimonial_cardProfilSec">
-                                    <div class="testimonial_cardProfil">
-                                    </div>
-                                </div>
-                                <div class="testimonial_content">
-                                    <p>Socialsino makes playing casino games so much more fun with friends!</p>
-                                    <h6>PixelPenny</h6>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- sec2 -->
-                        <div>
-                            <div class="testimonial_card">
-                                <div class="testimonial_cardProfilSec">
-                                    <div class="testimonial_cardProfil">
-                                    </div>
-                                </div>
-                                <div class="testimonial_content">
-                                    <p>The leaderboards and tournaments keep me coming back every day!</p>
-                                    <h6>ThunderTheo
-                                    </h6>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- sec3 -->
-                        <div>
-                            <div class="testimonial_card">
-                                <div class="testimonial_cardProfilSec">
-                                    <div class="testimonial_cardProfil">
-                                    </div>
-                                </div>
-                                <div class="testimonial_content">
-                                    <p>I love collecting rewards and climbing the ranks!</p>
-                                    <h6>BlazeBrandon
-                                    </h6>
-                                </div>
-                            </div>
-                        </div>
+        <!-- Spin & Win section start -->
+        <div class="SpinWin over-flow-h">
+            <div class="container">
+                <div class="SpinWin_wrapper" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="SpinWin_content">
+                        <h3 class="main-heading">Spin & Win Every Day!
+                        </h3>
+                        <p>Log in to claim your <strong>Daily Bonus Spin</strong> for extra rewards!
+                        </p>
+                        <p>
+                            <a href="signup" class="btn">Claim Your Daily Bonus</a>
+                        </p>
                     </div>
-
                 </div>
-                <p class="testimonial_desc"> <a href="#">Join Now and Play for Free</a></p>
             </div>
         </div>
+        <!-- Spin & Win section end -->
+
+
+        <!-- testimonali section  -->
+        <div class="testimonial ptb over-flow-h">
+            <div class="container">
+                <div class="testimonial_wrapper">
+                    <h2 class="main-heading">What Players Love About Socialsino ?
+                    </h2>
+                    <div class="testimonial_inner">
+
+                        <div class="testimonialSec">
+                            <!-- sec1 -->
+                            <div>
+                                <div class="testimonial_card" data-aos="fade-right" data-aos-duration="1500">
+                                    <div class="testimonial_cardProfilSec">
+                                        <div class="testimonial_cardProfil">
+                                        </div>
+                                    </div>
+                                    <div class="testimonial_content">
+                                        <p>Socialsino makes playing casino games so much more fun with friends!</p>
+                                        <h6>PixelPenny</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- sec2 -->
+                            <div>
+                                <div class="testimonial_card" data-aos="fade-down" data-aos-duration="1500">
+                                    <div class="testimonial_cardProfilSec">
+                                        <div class="testimonial_cardProfil">
+                                        </div>
+                                    </div>
+                                    <div class="testimonial_content">
+                                        <p>The leaderboards and tournaments keep me coming back every day!</p>
+                                        <h6>ThunderTheo
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- sec3 -->
+                            <div>
+                                <div class="testimonial_card" data-aos="fade-left" data-aos-duration="1500">
+                                    <div class="testimonial_cardProfilSec">
+                                        <div class="testimonial_cardProfil">
+                                        </div>
+                                    </div>
+                                    <div class="testimonial_content">
+                                        <p>I love collecting rewards and climbing the ranks!</p>
+                                        <h6>BlazeBrandon
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- sec1 -->
+                            <div>
+                                <div class="testimonial_card">
+                                    <div class="testimonial_cardProfilSec">
+                                        <div class="testimonial_cardProfil">
+                                        </div>
+                                    </div>
+                                    <div class="testimonial_content">
+                                        <p>Socialsino makes playing casino games so much more fun with friends!</p>
+                                        <h6>PixelPenny</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- sec2 -->
+                            <div>
+                                <div class="testimonial_card">
+                                    <div class="testimonial_cardProfilSec">
+                                        <div class="testimonial_cardProfil">
+                                        </div>
+                                    </div>
+                                    <div class="testimonial_content">
+                                        <p>The leaderboards and tournaments keep me coming back every day!</p>
+                                        <h6>ThunderTheo
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- sec3 -->
+                            <div>
+                                <div class="testimonial_card">
+                                    <div class="testimonial_cardProfilSec">
+                                        <div class="testimonial_cardProfil">
+                                        </div>
+                                    </div>
+                                    <div class="testimonial_content">
+                                        <p>I love collecting rewards and climbing the ranks!</p>
+                                        <h6>BlazeBrandon
+                                        </h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <p class="testimonial_desc"> <a href="new-games" class="btn">Join Now and Play for Free</a></p>
+                </div>
+            </div>
+        </div>
+
     </div>
+
+    <!-- ================== Desktop end ================== -->
+
+    <!--  ================ MObile  Versions Sections start ================  -->
+
+    <div class="mobile-view">
+
+        <section class="tp-banner" style="background-image:url(assets/images/homepage-banner.jpg)">
+            <div class="tp-banner-text">
+                <div class="tp-banner-text-group">
+                    <h2>This is a Social Casino Website</h2>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="top-list">
+
+                <div class="top-list-wrap">
+                    <div class="toplist-left">
+                        <div class="tp-logo tp-logo1 ">
+                            <a href="https://www.midnite.com/" class="cashed" target="_blank"
+                                style="background-image: url(assets/images/cashed-new.svg)">
+                            </a>
+                        </div>
+                        <div class="rating-wrap">
+                            <div class="rating-txt">
+                                <p>
+                                    9.9
+                                </p>
+                            </div>
+                        </div>
+                        <div class="Stars Stars--rating99"></div>
+                    </div>
+                    <div class="toplist-right">
+                        <div class="toplist-heading">
+                            <a href="#" target="_blank">
+                                <p>
+                                    Bet £10 Get £20 In Free Bets
+                                </p>
+                            </a>
+                        </div>
+                        <div class="top-list-btn">
+                            <a href="#" target="_blank" class="btn">
+                                Sign up
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ================  MObile  Versions Sections End  ================  -->
+
+
+
 
     <!-- footer section start -->
-    <footer class="footer">
+    <footer class="footer over-flow-h">
         <div class="container">
             <div class="footer_wrapper">
                 <div class="footer_topbar">
-                    <div class="footer_disclaimer">
+                    <div class="footer_disclaimer" data-aos="fade-up" data-aos-duration="1500">
                         <h4>Disclaimer
                         </h4>
                         <p>
@@ -437,19 +628,19 @@
                     </div>
                 </div>
                 <div class="footer_navbar">
-                    <ul class="footer_list">
+                    <ul class="footer_list" data-aos="fade-up" data-aos-duration="1500">
                         <li class="footer_item">
-                            <a href="privacy-policy.html" class="footer_link">
+                            <a href="privacy-policy" class="footer_link">
                                 Privacy Policy
                             </a>
                         </li>
                         <li class="footer_item">
-                            <a href="personal-data-policy.html" class="footer_link">
+                            <a href="personal-data-policy" class="footer_link">
                                 Personal Information Policy
                             </a>
                         </li>
                         <li class="footer_item">
-                            <a href="terms-and-conditions.html" class="footer_link">
+                            <a href="terms-and-conditions" class="footer_link">
                                 Terms and conditions
                             </a>
                         </li>
@@ -458,20 +649,20 @@
                 <div class="footer_btm">
                     <div class="footer_btmWrapp">
 
-                        <div class="Social">
+                        <div class="Social" data-aos="fade-down-right" data-aos-duration="1500">
                             <div class="widget footer-widget">
                                 <h4>Social Tags</h4>
                                 <div class="th-widget-contact">
                                     <div class="th-social style-mask">
                                         <a class="facebook" href="#"><i class="fab fa-facebook-f"></i></a>
-                                        <a class="twitter" href="#"><i class="fab fa-twitter"></i></a>
+                                        <a class="twitter" href="#"><i class="fa-brands fa-x-twitter" style="color: #74C0FC;"></i></a>
                                         <a class="instagram" href="#"><i class="fab fa-instagram"></i> </a>
                                         <a class="linkedin" href="#"><i class="fab fa-linkedin"></i></a>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <a href="/" class="ssl_linkIcon"></a>
+                        <a href="/" class="ssl_linkIcon" data-aos="fade-down-left" data-aos-duration="1500"></a>
                     </div>
 
                 </div>
@@ -482,9 +673,8 @@
             <div class="container">
                 <div class="row align-items-center justify-content-center">
                     <div class="col-lg-6">
-                        <p class="copyright-text bg-repeat background-image"
-                            style="background-image: url(&quot;assets/img/bg/jiji-bg.png&quot;);"><i
-                                class="fal fa-copyright"></i> Copyright 2025 <a href="/"> socialsino</a> All Rights
+                        <p class="copyright-text bg-repeat background-image"> Copyright 2025 <a href="/"> socialsino</a>
+                            All Rights
                             Reserved.</p>
                     </div>
                 </div>
@@ -494,7 +684,7 @@
     <!-- footer section end -->
 
     <!-- jquery link and slick slider link -->
-    <script src="assets/js/jquery-3.7.1.js"></script>
+    <script src="assets/js/jquery.js"></script>
     <!-- slick slider link -->
     <script src="assets/js/slick.min.js"></script>
     <!-- Bootstrap link -->

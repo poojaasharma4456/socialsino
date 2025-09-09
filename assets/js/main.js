@@ -22,72 +22,62 @@ window.addEventListener("scroll", function () {
 
 
 
-// slick slider code
-$('.perfectSlide').slick({
-    centerMode: true,
-    // centerPadding: '160px',
-    slidesToShow: 3,
-    autoplay: true,
-    speed: 500,
-    autoplaySpeed: 100,
-    // responsive: [
-    //   {
-    //     breakpoint: 1200,
-    //     settings: {
-    //       arrows: true,
-    //       centerMode: true,
-    //       centerPadding: '130px',
-    //       slidesToShow: 4
-    //     }
-    //   },
-    //   {
-    //     breakpoint: 1024,
-    //     settings: {
-    //       arrows: true,
-    //       centerMode: true,
-    //       centerPadding: '110px',
-    //       slidesToShow: 3
-    //     }
-    //   },
-    //   {
-    //     breakpoint: 768,
-    //     settings: {
-    //       arrows: true,
-    //       centerMode: true,
-    //       centerPadding: '60px',
-    //       slidesToShow: 2
-    //     }
-    //   },
-    //   {
-    //     breakpoint: 480,
-    //     settings: {
-    //       arrows: true,
-    //       centerMode: true,
-    //       centerPadding: '10px',
-    //       slidesToShow: 1
-    //     }
-    //   }
-    // ]
-
-});
-
+// *****************************features section  slick slider code *****************************
+  
 $('.perfectSlider').slick({
     infinite: true,
     slidesToShow: 3,
     slidesToScroll: 3,
     dots: true,
     speed: 500,
-    autoplay: false,     
-    autoplaySpeed: 2000, 
+    autoplay: true,
+    autoplaySpeed: 2000,
+    responsive: [
+        {
+            breakpoint: 1024,
+            settings: {
+                slidesToShow: 2,
+                slidesToScroll: 2,
+            }
+        },
+        {
+            breakpoint: 768,
+            settings: {
+                slidesToShow: 1,
+                slidesToScroll: 1,
+            }
+        },
+
+    ]
 });
 
+// ***************************** Testimonial section *****************************
 $('.testimonialSec').slick({
     infinite: true,
     slidesToShow: 3,
     slidesToScroll: 3,
     dots: true,
     speed: 500,
-    autoplay: false,     
-    autoplaySpeed: 2000, 
-    arrows: false
+    autoplay: true,
+    autoplaySpeed: 3000,
+    arrows: false,
+    responsive: [
+        {
+            breakpoint: 1024,
+            settings: {
+                slidesToShow: 2,
+                slidesToScroll: 2,
+            }
+        },
+        {
+            breakpoint: 768,
+            settings: {
+                slidesToShow: 1,
+                slidesToScroll: 1,
+            }
+        },
+
+    ]
 });
+
+AOS.init();
